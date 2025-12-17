@@ -200,4 +200,4 @@ const userCredits = async (req, res) => {            //Ye function logged-in use
 //     }
 // }
 
-export {registerUser,loginUser, userCredits, paymentRazorpay, verifyRazorpay}
+export {registerUser,loginUser, userCredits}

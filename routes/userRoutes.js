@@ -1,7 +1,7 @@
 
 
 import express from 'express'
-import { loginUser, paymentRazorpay, registerUser, userCredits, verifyRazorpay } from '../controllers/userController.js';
+import { loginUser, registerUser, userCredits } from '../controllers/userController.js';
 import authUser from '../middlewares/auth.js';
 
 
